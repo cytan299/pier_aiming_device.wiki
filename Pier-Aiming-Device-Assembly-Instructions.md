@@ -9,6 +9,6 @@ The assembly of the aiming device is obvious. The parts that are necessary are l
 
 The result should look like this after assembly:
 
-[aiming device](https://github.com/cytan299/pier_aiming_device/blob/master/pics/IMG_0085.jpeg)
+![aiming device](https://github.com/cytan299/pier_aiming_device/blob/master/pics/IMG_0085.jpeg)
 
 The only tricky part is the assembly of the threaded inserts
