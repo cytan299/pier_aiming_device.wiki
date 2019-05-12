@@ -33,7 +33,18 @@ Once zeroing is done, you will have to set the altitude to approximately where P
 
 ![aiming device ready](https://github.com/cytan299/pier_aiming_device/blob/master/pics/IMG_0082.jpeg)
 
+# Bugs and suggestions
+You can submit questions or bug reports using the
+[issues](https://github.com/cytan299/pier_aiming_device/issues) tab on
+the right and then click on **NEW**.
 
+# Copyright
+All the software, documentation, hardware that I have written is copyright 2018 C.Y. Tan.
 
+All software is released under GPLv3
 
+All documentation is released under:
+Creative Commons Attribution-ShareAlike 3.0 Unported License
+GNU Free Documentation License, Version 1.3
+Creative Commons Attribution-ShareAlike 4.0 International License
 
