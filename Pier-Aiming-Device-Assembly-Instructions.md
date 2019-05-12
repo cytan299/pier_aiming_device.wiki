@@ -11,4 +11,8 @@ The result should look like this after assembly:
 
 ![aiming device](https://github.com/cytan299/pier_aiming_device/blob/master/pics/IMG_0085.jpeg)
 
-The only tricky part is the assembly of the threaded inserts
+The only tricky part is the assembly of the threaded inserts. Instructions for using a soldering iron to heat up the threaded insert into the lower hole of both platforms can be found [here](https://www.youtube.com/watch?v=MoAji1iq_nk).
+
+The platforms after the threaded inserts have been inserted are shown here:
+![threaded inserts](https://github.com/cytan299/pier_aiming_device/blob/master/pics/IMG_0071.jpeg)
+
