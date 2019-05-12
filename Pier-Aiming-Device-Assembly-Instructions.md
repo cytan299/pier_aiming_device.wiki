@@ -1,1 +1,2 @@
-Welcome to the pier_aiming_device wiki!
+# Pier Aiming Device Assembly Instructions
+
